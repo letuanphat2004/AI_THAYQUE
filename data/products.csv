@@ -1,0 +1,97 @@
+product_id,name,category,price,rating,stock,description,image_url
+P0001,Smartphone X12,Electronics,977.17,3.1,70,High-quality smartphone x12 in the Electronics category.,https://picsum.photos/seed/1/300/300
+P0002,Laptop Pro,Electronics,405.09,3.3,26,High-quality laptop pro in the Electronics category.,https://picsum.photos/seed/2/300/300
+P0003,Wireless Headphones,Electronics,1031.21,4.8,22,High-quality wireless headphones in the Electronics category.,https://picsum.photos/seed/3/300/300
+P0004,Smart Watch,Electronics,906.21,3.1,23,High-quality smart watch in the Electronics category.,https://picsum.photos/seed/4/300/300
+P0005,"Tablet 10""",Electronics,367.03,4.0,6,"High-quality tablet 10"" in the Electronics category.",https://picsum.photos/seed/5/300/300
+P0006,DSLR Camera,Electronics,863.81,4.4,179,High-quality dslr camera in the Electronics category.,https://picsum.photos/seed/6/300/300
+P0007,Bluetooth Speaker,Electronics,840.17,3.4,150,High-quality bluetooth speaker in the Electronics category.,https://picsum.photos/seed/7/300/300
+P0008,Gaming Monitor,Electronics,453.38,4.7,194,High-quality gaming monitor in the Electronics category.,https://picsum.photos/seed/8/300/300
+P0009,4K TV,Electronics,1218.44,4.4,87,High-quality 4k tv in the Electronics category.,https://picsum.photos/seed/9/300/300
+P0010,Smart TV,Electronics,452.91,3.4,195,High-quality smart tv in the Electronics category.,https://picsum.photos/seed/10/300/300
+P0011,Wireless Earbuds,Electronics,538.06,3.2,24,High-quality wireless earbuds in the Electronics category.,https://picsum.photos/seed/11/300/300
+P0012,Gaming Mouse,Electronics,570.52,3.7,67,High-quality gaming mouse in the Electronics category.,https://picsum.photos/seed/12/300/300
+P0013,Classic T-Shirt,Clothing,163.35,4.5,137,High-quality classic t-shirt in the Clothing category.,https://picsum.photos/seed/13/300/300
+P0014,Slim Jeans,Clothing,33.72,4.8,20,High-quality slim jeans in the Clothing category.,https://picsum.photos/seed/14/300/300
+P0015,Summer Dress,Clothing,114.89,4.7,158,High-quality summer dress in the Clothing category.,https://picsum.photos/seed/15/300/300
+P0016,Winter Jacket,Clothing,178.24,3.7,49,High-quality winter jacket in the Clothing category.,https://picsum.photos/seed/16/300/300
+P0017,Running Sneakers,Clothing,143.87,3.1,58,High-quality running sneakers in the Clothing category.,https://picsum.photos/seed/17/300/300
+P0018,Baseball Cap,Clothing,156.88,5.0,59,High-quality baseball cap in the Clothing category.,https://picsum.photos/seed/18/300/300
+P0019,Wool Scarf,Clothing,174.63,3.8,116,High-quality wool scarf in the Clothing category.,https://picsum.photos/seed/19/300/300
+P0020,Cotton Socks,Clothing,130.78,3.7,94,High-quality cotton socks in the Clothing category.,https://picsum.photos/seed/20/300/300
+P0021,Leather Belt,Clothing,77.5,4.3,179,High-quality leather belt in the Clothing category.,https://picsum.photos/seed/21/300/300
+P0022,Casual Hoodie,Clothing,187.96,4.3,155,High-quality casual hoodie in the Clothing category.,https://picsum.photos/seed/22/300/300
+P0023,Business Shirt,Clothing,130.65,4.1,62,High-quality business shirt in the Clothing category.,https://picsum.photos/seed/23/300/300
+P0024,Yoga Pants,Clothing,41.05,3.8,163,High-quality yoga pants in the Clothing category.,https://picsum.photos/seed/24/300/300
+P0025,The Great Novel,Books,43.78,3.4,83,High-quality the great novel in the Books category.,https://picsum.photos/seed/25/300/300
+P0026,Python Mastery,Books,51.83,4.6,58,High-quality python mastery in the Books category.,https://picsum.photos/seed/26/300/300
+P0027,Manga Collection,Books,50.73,4.6,102,High-quality manga collection in the Books category.,https://picsum.photos/seed/27/300/300
+P0028,Steve Jobs Bio,Books,21.92,3.4,145,High-quality steve jobs bio in the Books category.,https://picsum.photos/seed/28/300/300
+P0029,Atomic Habits,Books,53.57,3.6,167,High-quality atomic habits in the Books category.,https://picsum.photos/seed/29/300/300
+P0030,Italian Cuisine,Books,33.96,4.8,164,High-quality italian cuisine in the Books category.,https://picsum.photos/seed/30/300/300
+P0031,Cosmos,Books,31.86,3.5,63,High-quality cosmos in the Books category.,https://picsum.photos/seed/31/300/300
+P0032,World History,Books,46.74,4.1,191,High-quality world history in the Books category.,https://picsum.photos/seed/32/300/300
+P0033,Art of War,Books,38.4,4.8,102,High-quality art of war in the Books category.,https://picsum.photos/seed/33/300/300
+P0034,Think & Grow Rich,Books,26.82,5.0,35,High-quality think & grow rich in the Books category.,https://picsum.photos/seed/34/300/300
+P0035,Deep Work,Books,34.5,3.2,12,High-quality deep work in the Books category.,https://picsum.photos/seed/35/300/300
+P0036,Clean Code,Books,52.78,3.3,40,High-quality clean code in the Books category.,https://picsum.photos/seed/36/300/300
+P0037,3-Seat Sofa,Home & Garden,637.82,3.8,16,High-quality 3-seat sofa in the Home & Garden category.,https://picsum.photos/seed/37/300/300
+P0038,Dining Table,Home & Garden,320.12,4.2,119,High-quality dining table in the Home & Garden category.,https://picsum.photos/seed/38/300/300
+P0039,Office Chair,Home & Garden,432.71,4.9,2,High-quality office chair in the Home & Garden category.,https://picsum.photos/seed/39/300/300
+P0040,LED Lamp,Home & Garden,550.62,3.2,137,High-quality led lamp in the Home & Garden category.,https://picsum.photos/seed/40/300/300
+P0041,Linen Curtains,Home & Garden,605.68,4.5,87,High-quality linen curtains in the Home & Garden category.,https://picsum.photos/seed/41/300/300
+P0042,Succulent Plant,Home & Garden,107.01,3.9,116,High-quality succulent plant in the Home & Garden category.,https://picsum.photos/seed/42/300/300
+P0043,Wall Mirror,Home & Garden,22.53,4.4,184,High-quality wall mirror in the Home & Garden category.,https://picsum.photos/seed/43/300/300
+P0044,Area Rug,Home & Garden,225.44,4.0,45,High-quality area rug in the Home & Garden category.,https://picsum.photos/seed/44/300/300
+P0045,Bookshelf,Home & Garden,415.99,3.2,160,High-quality bookshelf in the Home & Garden category.,https://picsum.photos/seed/45/300/300
+P0046,Coffee Table,Home & Garden,252.79,4.3,155,High-quality coffee table in the Home & Garden category.,https://picsum.photos/seed/46/300/300
+P0047,Garden Tools,Home & Garden,175.15,3.7,41,High-quality garden tools in the Home & Garden category.,https://picsum.photos/seed/47/300/300
+P0048,Storage Box,Home & Garden,440.72,4.6,135,High-quality storage box in the Home & Garden category.,https://picsum.photos/seed/48/300/300
+P0049,Trail Running Shoes,Sports,551.91,4.2,125,High-quality trail running shoes in the Sports category.,https://picsum.photos/seed/49/300/300
+P0050,Thick Yoga Mat,Sports,21.49,4.9,78,High-quality thick yoga mat in the Sports category.,https://picsum.photos/seed/50/300/300
+P0051,Iron Dumbbell,Sports,151.28,3.5,145,High-quality iron dumbbell in the Sports category.,https://picsum.photos/seed/51/300/300
+P0052,Mountain Bike,Sports,568.7,3.2,124,High-quality mountain bike in the Sports category.,https://picsum.photos/seed/52/300/300
+P0053,Safety Helmet,Sports,491.45,5.0,136,High-quality safety helmet in the Sports category.,https://picsum.photos/seed/53/300/300
+P0054,Steel Water Bottle,Sports,461.84,3.3,121,High-quality steel water bottle in the Sports category.,https://picsum.photos/seed/54/300/300
+P0055,Sports Gym Bag,Sports,568.64,3.3,135,High-quality sports gym bag in the Sports category.,https://picsum.photos/seed/55/300/300
+P0056,Jump Rope,Sports,524.74,3.8,54,High-quality jump rope in the Sports category.,https://picsum.photos/seed/56/300/300
+P0057,Tennis Racket,Sports,558.06,4.5,176,High-quality tennis racket in the Sports category.,https://picsum.photos/seed/57/300/300
+P0058,Basketball,Sports,128.68,3.6,171,High-quality basketball in the Sports category.,https://picsum.photos/seed/58/300/300
+P0059,Swim Goggles,Sports,393.43,3.9,132,High-quality swim goggles in the Sports category.,https://picsum.photos/seed/59/300/300
+P0060,Resistance Band,Sports,276.38,3.5,16,High-quality resistance band in the Sports category.,https://picsum.photos/seed/60/300/300
+P0061,Matte Lipstick,Beauty,54.02,4.2,58,High-quality matte lipstick in the Beauty category.,https://picsum.photos/seed/61/300/300
+P0062,Full Coverage Foundation,Beauty,90.32,3.0,181,High-quality full coverage foundation in the Beauty category.,https://picsum.photos/seed/62/300/300
+P0063,Floral Perfume,Beauty,96.51,3.5,8,High-quality floral perfume in the Beauty category.,https://picsum.photos/seed/63/300/300
+P0064,Vitamin C Moisturizer,Beauty,129.65,3.1,60,High-quality vitamin c moisturizer in the Beauty category.,https://picsum.photos/seed/64/300/300
+P0065,Argan Shampoo,Beauty,45.38,4.0,138,High-quality argan shampoo in the Beauty category.,https://picsum.photos/seed/65/300/300
+P0066,Gel Nail Polish,Beauty,24.19,4.9,146,High-quality gel nail polish in the Beauty category.,https://picsum.photos/seed/66/300/300
+P0067,Eye Shadow Palette,Beauty,88.55,3.5,121,High-quality eye shadow palette in the Beauty category.,https://picsum.photos/seed/67/300/300
+P0068,Lengthening Mascara,Beauty,122.09,3.4,24,High-quality lengthening mascara in the Beauty category.,https://picsum.photos/seed/68/300/300
+P0069,Face Serum,Beauty,100.55,3.7,105,High-quality face serum in the Beauty category.,https://picsum.photos/seed/69/300/300
+P0070,Sunscreen SPF50,Beauty,72.72,4.5,172,High-quality sunscreen spf50 in the Beauty category.,https://picsum.photos/seed/70/300/300
+P0071,Exfoliating Scrub,Beauty,99.75,4.3,15,High-quality exfoliating scrub in the Beauty category.,https://picsum.photos/seed/71/300/300
+P0072,Tinted Lip Balm,Beauty,63.38,3.7,27,High-quality tinted lip balm in the Beauty category.,https://picsum.photos/seed/72/300/300
+P0073,Premium Coffee Beans,Food & Drinks,22.15,3.4,114,High-quality premium coffee beans in the Food & Drinks category.,https://picsum.photos/seed/73/300/300
+P0074,Green Tea Set,Food & Drinks,13.79,3.4,118,High-quality green tea set in the Food & Drinks category.,https://picsum.photos/seed/74/300/300
+P0075,Whey Protein Bar,Food & Drinks,22.24,4.8,113,High-quality whey protein bar in the Food & Drinks category.,https://picsum.photos/seed/75/300/300
+P0076,Daily Vitamins,Food & Drinks,65.22,4.7,25,High-quality daily vitamins in the Food & Drinks category.,https://picsum.photos/seed/76/300/300
+P0077,Healthy Snack Pack,Food & Drinks,6.9,5.0,3,High-quality healthy snack pack in the Food & Drinks category.,https://picsum.photos/seed/77/300/300
+P0078,Cold-Press Juice,Food & Drinks,77.61,4.9,60,High-quality cold-press juice in the Food & Drinks category.,https://picsum.photos/seed/78/300/300
+P0079,Organic Granola,Food & Drinks,15.81,4.0,54,High-quality organic granola in the Food & Drinks category.,https://picsum.photos/seed/79/300/300
+P0080,Dark Chocolate Box,Food & Drinks,69.58,4.8,42,High-quality dark chocolate box in the Food & Drinks category.,https://picsum.photos/seed/80/300/300
+P0081,Herbal Tea,Food & Drinks,32.18,5.0,67,High-quality herbal tea in the Food & Drinks category.,https://picsum.photos/seed/81/300/300
+P0082,Energy Drink,Food & Drinks,74.34,4.6,73,High-quality energy drink in the Food & Drinks category.,https://picsum.photos/seed/82/300/300
+P0083,Almond Butter,Food & Drinks,35.57,4.9,200,High-quality almond butter in the Food & Drinks category.,https://picsum.photos/seed/83/300/300
+P0084,Chia Seeds,Food & Drinks,45.79,4.4,39,High-quality chia seeds in the Food & Drinks category.,https://picsum.photos/seed/84/300/300
+P0085,LEGO City Set,Toys,30.89,3.4,14,High-quality lego city set in the Toys category.,https://picsum.photos/seed/85/300/300
+P0086,Barbie Doll,Toys,73.71,4.1,191,High-quality barbie doll in the Toys category.,https://picsum.photos/seed/86/300/300
+P0087,Monopoly Board,Toys,44.5,3.1,122,High-quality monopoly board in the Toys category.,https://picsum.photos/seed/87/300/300
+P0088,Jigsaw Puzzle 1000,Toys,65.31,4.7,40,High-quality jigsaw puzzle 1000 in the Toys category.,https://picsum.photos/seed/88/300/300
+P0089,RC Racing Car,Toys,16.26,4.0,47,High-quality rc racing car in the Toys category.,https://picsum.photos/seed/89/300/300
+P0090,Iron Man Figure,Toys,17.54,3.1,60,High-quality iron man figure in the Toys category.,https://picsum.photos/seed/90/300/300
+P0091,Play-Doh Pack,Toys,54.42,4.9,145,High-quality play-doh pack in the Toys category.,https://picsum.photos/seed/91/300/300
+P0092,Giant Teddy Bear,Toys,37.08,4.2,158,High-quality giant teddy bear in the Toys category.,https://picsum.photos/seed/92/300/300
+P0093,Mini Drone,Toys,19.02,4.3,144,High-quality mini drone in the Toys category.,https://picsum.photos/seed/93/300/300
+P0094,Building Blocks,Toys,67.51,4.9,52,High-quality building blocks in the Toys category.,https://picsum.photos/seed/94/300/300
+P0095,Card Game Set,Toys,83.67,3.6,67,High-quality card game set in the Toys category.,https://picsum.photos/seed/95/300/300
+P0096,Kinetic Sand,Toys,53.54,4.3,76,High-quality kinetic sand in the Toys category.,https://picsum.photos/seed/96/300/300

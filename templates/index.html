@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopAI — Mua sắm thông minh</title>
+  <link rel="stylesheet" href="/static/css/style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+<!-- ══════════ NAVBAR ══════════ -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="logo" href="/"><i class="fas fa-robot"></i> ShopAI</a>
+
+    <div class="search-bar">
+      <input id="searchInput" type="text" placeholder="Tìm kiếm sản phẩm…" onkeydown="if(event.key==='Enter')doSearch()"/>
+      <button onclick="doSearch()"><i class="fas fa-search"></i></button>
+    </div>
+
+    <div class="nav-actions">
+      <span class="user-badge"><i class="fas fa-user-circle"></i> {{ user_id }}</span>
+      <button class="cart-btn" onclick="openCart()">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cartCount">0</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Category tabs -->
+  <div class="cat-tabs">
+    <button class="cat-tab active" onclick="filterCategory('',this)">Tất cả</button>
+    {% for cat in categories %}
+    <button class="cat-tab" onclick="filterCategory('{{cat}}',this)">{{cat}}</button>
+    {% endfor %}
+  </div>
+</nav>
+
+<!-- ══════════ HERO ══════════ -->
+<section class="hero">
+  <div class="hero-content">
+    <h1><i class="fas fa-brain"></i> AI-Powered Shopping</h1>
+    <p>Trải nghiệm mua sắm thông minh với gợi ý cá nhân hoá từ AI</p>
+    <button class="hero-btn" onclick="document.getElementById('searchInput').focus()">
+      <i class="fas fa-bolt"></i> Khám phá ngay
+    </button>
+  </div>
+</section>
+
+<!-- ══════════ SEARCH RESULTS ══════════ -->
+<section id="searchSection" class="section hidden">
+  <div class="section-header">
+    <h2><i class="fas fa-search"></i> Kết quả tìm kiếm</h2>
+    <button class="close-btn" onclick="closeSearch()"><i class="fas fa-times"></i></button>
+  </div>
+  <div id="searchResults" class="product-grid"></div>
+
+  <div id="ragSuggest" class="rag-box hidden">
+    <div class="rag-icon"><i class="fas fa-robot"></i></div>
+    <p id="ragMessage"></p>
+  </div>
+
+  <h3 class="sub-title"><i class="fas fa-lightbulb"></i> AI gợi ý thêm</h3>
+  <div id="aiSuggestions" class="product-grid"></div>
+</section>
+
+<!-- ══════════ FEATURED PRODUCTS ══════════ -->
+<section class="section">
+  <div class="section-header">
+    <h2><i class="fas fa-fire"></i> Sản phẩm nổi bật</h2>
+    <a href="#" onclick="loadRecommendations()">Xem gợi ý AI →</a>
+  </div>
+  <div id="productGrid" class="product-grid">
+    {% for p in featured %}
+    <div class="product-card" onclick="viewProduct('{{p.product_id}}','{{p.name}}','{{p.category}}')">
+      <div class="product-img">
+        <img src="{{p.image_url}}" alt="{{p.name}}" loading="lazy" onerror="this.src='https://picsum.photos/seed/default/300/300'"/>
+        <span class="badge-cat">{{p.category}}</span>
+      </div>
+      <div class="product-body">
+        <h4>{{p.name}}</h4>
+        <div class="product-meta">
+          <span class="price">${{"%.2f"|format(p.price)}}</span>
+          <span class="rating"><i class="fas fa-star"></i> {{p.rating}}</span>
+        </div>
+        <button class="btn-cart" onclick="event.stopPropagation();addToCart('{{p.product_id}}','{{p.name}}')">
+          <i class="fas fa-cart-plus"></i> Thêm
+        </button>
+      </div>
+    </div>
+    {% endfor %}
+  </div>
+</section>
+
+<!-- ══════════ AI RECOMMENDATIONS ══════════ -->
+<section id="recSection" class="section hidden">
+  <div class="section-header">
+    <h2><i class="fas fa-magic"></i> Gợi ý dành riêng cho bạn</h2>
+  </div>
+  <div id="recGrid" class="product-grid"></div>
+</section>
+
+<!-- ══════════ CART SIDEBAR ══════════ -->
+<div id="cartOverlay" class="overlay hidden" onclick="closeCart()"></div>
+<div id="cartSidebar" class="cart-sidebar">
+  <div class="cart-header">
+    <h3><i class="fas fa-shopping-cart"></i> Giỏ hàng</h3>
+    <button onclick="closeCart()"><i class="fas fa-times"></i></button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div class="cart-footer">
+    <div class="cart-total">Tổng: <strong id="cartTotal">$0.00</strong></div>
+    <button class="btn-checkout" onclick="alert('Đặt hàng thành công! 🎉')">
+      <i class="fas fa-credit-card"></i> Thanh toán
+    </button>
+  </div>
+
+  <!-- Similar products after add_to_cart -->
+  <div id="cartRec" class="cart-recs hidden">
+    <h4><i class="fas fa-lightbulb"></i> Có thể bạn cũng thích</h4>
+    <div id="cartRecGrid" class="mini-grid"></div>
+  </div>
+</div>
+
+<!-- ══════════ ADD TO CART TOAST ══════════ -->
+<div id="toast" class="toast hidden"></div>
+
+<!-- ══════════ CHAT WIDGET ══════════ -->
+<div id="chatWidget">
+  <!-- Toggle button -->
+  <button id="chatToggle" onclick="toggleChat()" title="Chat với AI">
+    <i class="fas fa-comments"></i>
+    <span id="chatBadge" class="chat-badge hidden">1</span>
+  </button>
+
+  <!-- Chat panel -->
+  <div id="chatPanel" class="chat-panel hidden">
+    <!-- Header -->
+    <div class="chat-header">
+      <div class="bot-avatar"><i class="fas fa-robot"></i></div>
+      <div class="bot-info">
+        <span class="bot-name">ShopBot AI</span>
+        <span class="bot-status"><i class="fas fa-circle"></i> Online</span>
+      </div>
+      <div class="chat-header-actions">
+        <button onclick="clearChat()" title="Xóa lịch sử"><i class="fas fa-trash-alt"></i></button>
+        <button onclick="toggleChat()"><i class="fas fa-times"></i></button>
+      </div>
+    </div>
+
+    <!-- Messages -->
+    <div id="chatMessages" class="chat-messages">
+      <div class="msg bot-msg">
+        <div class="msg-avatar"><i class="fas fa-robot"></i></div>
+        <div class="msg-content">
+          <p>Xin chào! 👋 Tôi là <strong>ShopBot AI</strong>. Tôi có thể giúp bạn:</p>
+          <div class="quick-actions">
+            <button onclick="sendQuick('Gợi ý sản phẩm hot')">🔥 Sản phẩm hot</button>
+            <button onclick="sendQuick('Tìm Electronics')">💻 Electronics</button>
+            <button onclick="sendQuick('Gợi ý cho tôi')">✨ Gợi ý cá nhân</button>
+            <button onclick="sendQuick('Sản phẩm giá rẻ')">💰 Giá tốt</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Typing indicator -->
+    <div id="typingIndicator" class="typing-indicator hidden">
+      <div class="msg-avatar"><i class="fas fa-robot"></i></div>
+      <div class="typing-dots"><span></span><span></span><span></span></div>
+    </div>
+
+    <!-- Input -->
+    <div class="chat-input-bar">
+      <input id="chatInput" type="text" placeholder="Nhập tin nhắn…"
+             onkeydown="if(event.key==='Enter')sendChat()"/>
+      <button id="sendBtn" onclick="sendChat()">
+        <i class="fas fa-paper-plane"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script src="/static/js/app.js"></script>
+</body>
+</html>
